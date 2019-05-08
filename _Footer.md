@@ -15,6 +15,11 @@ Estas son las funciones especificas que se pueden realizar:
 2. TUTORIAL
 Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas:
     1. INICIO
-![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO.PNG)
+
+       ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO.PNG)
+
+       Esta es la pantalla de inicio del programa ('home'), en la cual podemos elegir entre:
+        * Iniciar sesión ( pulsando la tecla 1, accederemos a la opción que nos permite introducir nuestro usuario y contraseña, ya registrados anteriormente, e iniciar sesion)
+        * 
 
 
