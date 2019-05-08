@@ -12,3 +12,7 @@ Estas son las funciones especificas que se pueden realizar:
     * Iniciar sesión ( el empleado o dueño, no cuenta con un nombre de usuario, cuenta con pin secreto establecido por la empresa con el que accede directamente a ajustes internos)
     * Introducir nuevas rutas ( el empleado puede implementar nuevas rutas, introduciendo el lugar de origen, destino asi como el numero de kilimetros)
     * Cambiar tarifas (el empleado goza de la posibilidad de cambiar el precio de las tarifas establecidas inicialmente)
+2. TUTORIAL
+Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas:
+    1. INICIO
+
