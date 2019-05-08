@@ -15,5 +15,6 @@ Estas son las funciones especificas que se pueden realizar:
 2. TUTORIAL
 Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas:
     1. INICIO
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO.PNG)
 
 
