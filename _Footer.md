@@ -36,7 +36,17 @@ Ahora que ya conocemos todas las funciones del programa, veamos paso por paso co
         ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%201.PNG)
 
          Se nos pide que distingamos si nos vamos a identificar como usuarios o como empleados:
-         >>Como empleados:
+         - Como empleados, tecla (2): 
+
+             ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SISION%20EMPLEADO.PNG)
+
+              Tendremos que introducir directamente la 'clave secreta de la empresa' la cual solo conocen los empleados ( 1234) y con ello accederemos a las opciones que se brindan al empleado.
+
+          - Como usuarios, tecla (1):
+
+              ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%20USUARIO.PNG)
+
+
 
 
 
