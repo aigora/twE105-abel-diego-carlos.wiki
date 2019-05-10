@@ -28,10 +28,10 @@ Ahora que ya conocemos todas las funciones del programa, veamos paso por paso co
 
        ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/REGISTRO.PNG)
 
-       Nos serán solicitados un nombre de usuario (ej:carlos) y una contraseña(ej:123456) que debemos introducir y presionar a tecla 'enter', para que estos datos queden almacenados y posteriormente podamos iniciar sesión con ellos.
+       Nos serán solicitados un nombre de usuario (ej:carlos) y una contraseña(ej:123456) que debemos introducir, y presionar a tecla 'enter', para que estos datos queden almacenados, y posteriormente podamos iniciar sesión con ellos.
    3. INICIO DE SESIÓN
 
-       Una vez que nos hallamos registrados en el 'home' deberemos pulsar la tecla 1, para iniciar sesión con los datos anteriormente registrados, en tal caso:
+       Una vez que nos hallamos registrados, en el 'home' deberemos pulsar la tecla 1, para iniciar sesión  en tal caso:
 
         ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%201.PNG)
 
@@ -40,11 +40,11 @@ Ahora que ya conocemos todas las funciones del programa, veamos paso por paso co
 
              ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SISION%20EMPLEADO.PNG)
 
-              Tendremos que introducir directamente la 'clave secreta de la empresa' la cual solo conocen los empleados ( 1234) y con ello accederemos a las opciones que se brindan al empleado.
+              Tendremos que introducir directamente la 'clave secreta de la empresa' la cual, slo conocen los empleados ( 1234) y con ello accederemos a las opciones que se brindan al empleado.
          - Como usuarios, tecla (1):
 
               ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%20USUARIO.PNG)
-               Tendremos que introducir el usuario y contraseña anteriormente registrados para acceder a las opciones que se le brindan al usuario
+               Tendremos que introducir el usuario y contraseña anteriormente registrados para acceder a las opciones que se le brindan al usuario´.
 
 
 
