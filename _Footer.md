@@ -41,10 +41,10 @@ Ahora que ya conocemos todas las funciones del programa, veamos paso por paso co
              ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SISION%20EMPLEADO.PNG)
 
               Tendremos que introducir directamente la 'clave secreta de la empresa' la cual solo conocen los empleados ( 1234) y con ello accederemos a las opciones que se brindan al empleado.
-
-          - Como usuarios, tecla (1):
+         - Como usuarios, tecla (1):
 
               ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%20USUARIO.PNG)
+               Tendremos que introducir el usuario y contraseña anteriormente registrados para acceder a las opciones que se le brindan al usuario
 
 
 
