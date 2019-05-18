@@ -2,7 +2,7 @@
 
 Recuerda, el transporte del futuro, está en camino.
 
-[1. Breve explicación](https://github.com/aigora/twE105-abel-diego-carlos/wiki/Breve-explicaci%C3%B3n)
+[1. Breve explicación]()
 
 [2. Tutorial](https://github.com/aigora/twE105-abel-diego-carlos/wiki/Tutorial)
 
