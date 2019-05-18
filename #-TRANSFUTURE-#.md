@@ -1,6 +1,11 @@
-**Bienvenido**, esta es la "Wiki" del proyecto "TRANSFUTURE", aquí podrás encontrar toda la información necesaria sobre nuestro proyecto.
+**Bienvenido**, esta es la "Wiki" del proyecto **"TRANSFUTURE"**, aquí podrás encontrar toda la información necesaria sobre nuestro proyecto.
+Recuerda, el transporte del futuro, está en camino.
 
-1. [Breve explicación] (https://github.com/aigora/twE105-abel-diego-carlos/wiki/Breve-explicaci%C3%B3n)
-2. [Tutorial] (https://github.com/aigora/twE105-abel-diego-carlos/wiki/Tutorial)
-3. [Código] 
-4. [Conclusión]
+[1. Breve explicación](https://github.com/aigora/twE105-abel-diego-carlos/wiki/Breve-explicaci%C3%B3n)
+
+[2. Tutorial](https://github.com/aigora/twE105-abel-diego-carlos/wiki/Tutorial)
+
+[3. Código] 
+
+[4. Conclusión]
+
