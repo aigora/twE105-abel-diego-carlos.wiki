@@ -7,7 +7,7 @@
 
 [3. Código] 
 
-[4. Logo](
+[4. Logo](https://github.com/aigora/twE105-abel-diego-carlos/wiki/4.-Logo)
 
 [5. Conclusión](https://github.com/aigora/twE105-abel-diego-carlos/wiki/4.Conclusi%C3%B3n)
 
