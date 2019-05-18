@@ -1,6 +1,6 @@
 **TUTORIAL**
 
-Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas
+Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas:
 
 1. INICIO
 
