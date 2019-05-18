@@ -46,7 +46,7 @@ Se nos pide que distingamos si nos vamos a identificar como usuarios o como empl
 
 ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SISION%20EMPLEADO.PNG)
 
-Tendremos que introducir directamente la 'clave secreta de la empresa' la cual, slo conocen los empleados ( 1234) y con ello accederemos a las opciones que se brindan al empleado.
+Tendremos que introducir directamente la 'clave secreta de la empresa' la cual, sOlo conocen los empleados (123456) y con ello accederemos a las opciones que se brindan al empleado.
 - Como usuarios, tecla (1):
 
 ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%20USUARIO.PNG)
@@ -59,20 +59,60 @@ Una vez hallamos iniciado sesión como usuarios, comenzaremos a organizar nuestr
 
 ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/INICIO%20DE%20SESION%20COMO%20USUARIO.PNG)
 
-Tendremos que introducir el origen de nuestro viaje (MADRID) así como el destino (SEVILLA), seguidamente al pulsar 'ENTER', comprobara si la ruta esta disponible.
+Tendremos que introducir el origen de nuestro viaje (MADRID) así como el destino (SEVILLA), seguidamente al pulsar 'ENTER', comprobara si la ruta esta disponible:
 
--En el caso de que no esté disponible nos avisara de ello. (mas adelante veremos como el empleado si que puede introducir nuevas rutas).
--En el caso de que la ruta si esté disponible:
+- En el caso de que no esté disponible nos avisara de ello. (mas adelante veremos como el empleado si que puede introducir nuevas rutas):
 
-![](      
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/RUTA%20NO%20DISPONIBLE.PNG)
 
-Comenzaremos a establecer los detalles:
+- En el caso de que la ruta si esté disponible:
 
-![](
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/detalles%20viaje.PNG)  
 
-Tendremos que responder a una serie de preguntas en función de las cuales se configurará el precio del billete:
+Comenzaremos a establecer los detalles, tendremos que responder a una serie de preguntas en función de las cuales se configurará el precio del billete:
 
-![](
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/DETALLES%20VIAJE%202.PNG)
+
+ Como se puede observar, finalmente nos comunicara el precio final de nuestro billete.
+
+   5. INICIO DE SESIÓN COMO EMPLEADO
+
+En primer lugar introduciremos la clave de los empleados:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/empleado1.PNG)
+
+- Si no es correcta:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/empleado%20pin%20incorrecto.PNG)
+
+Nos informa de ello, y nos brinda de nuevo otro intento para introducir la contraseña, recordándonos que tenemos como máximo tres intentos. 
+Si en el segundo intento introducimos la contraseña correcta, accederemos alas opciones al empleado.
+Si continuamos fallando:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/empleado3.PNG)
+
+Nos irá avisando del número de intentos que llevamos.
+Y cuando el numero de intentos sea superado:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/empleado4.PNG)
+
+- Si es correcta, accederá al menú de empleado:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/emplado5.PNG)
+
+Podremos elegir entre introducir nuevas rutas o cambiar los precios establecidos:
+ - Introducir nuevas rutas:
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/NUEVA%20RUTA.PNG)
+
+Nos solicitara introducir el origen (MADRID) y el destino (ASTURIAS) así como la distancia en kilometros que existen entre origen y destino. 
+Si todo es correcto, pulsando la tecla 'ENTER', dicha ruta se guardará en los ficheros del programa para que esté disponible para los usuarios.
+
+
+
+
+
+
 
 
 
