@@ -101,18 +101,31 @@ Y cuando el numero de intentos sea superado:
 ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/emplado5.PNG)
 
 Podremos elegir entre introducir nuevas rutas o cambiar los precios establecidos:
- - Introducir nuevas rutas:
+
+(1)_Introducir nuevas rutas:_
 
 ![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/NUEVA%20RUTA.PNG)
 
 Nos solicitara introducir el origen (MADRID) y el destino (ASTURIAS) así como la distancia en kilometros que existen entre origen y destino. 
-Si todo es correcto, pulsando la tecla 'ENTER', dicha ruta se guardará en los ficheros del programa para que esté disponible para los usuarios.
- - Cambiar precios:
+Si todo es correcto, pulsando la tecla 'ENTER', dicha ruta se guardará en los ficheros del programa para que este esté disponible para los usuarios.
 
-![](
+(2)_Modificar precios:_
+
+![](https://github.com/aigora/twE105-abel-diego-carlos/blob/master/images/modificar%20precios.PNG)
 
 Se nos pedirá introducir las nuevas tasas; teniendo en cuenta que:
-  - Para introducir el nuevo precio del kilometraje, tendremos que introducir el precio en euros que se va a cobrar por kilimetro recorrido.
+ * Para introducir el nuevo precio del kilometraje, tendremos que introducir el precio en euros que se va a cobrar por kilómetro recorrido (ej: 0.08€/km).
+ * Para introducir el nuevo suplemento del servicio nocturno, tendremos que introducir el tanto por uno en proporción al precio que queremos cobrar (ej: un 1% extra por servicio nocturno, escribiremos 0.01) esta cantidad será multiplicada por la distancia, y el resultado será el suplemento sobre el precio base, siendo el precio base el precio por kilómetro por el numero de kilómetros totales.
+ * Para introducir el nuevo suplemento por el servicio premium, seguiremos exactamente el mismo procedimiento que con el suplemento por el servicio nocturno.
+
+Es decir:
+
+PRECIO FINAL: precio base + suplemento por nocturnidad + suplemento por el servicio premium
+
+
+
+
+
 
 
 
