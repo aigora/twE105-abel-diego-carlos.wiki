@@ -1,4 +1,4 @@
-** TUTORIAL**
+**TUTORIAL**
 
 Ahora que ya conocemos todas las funciones del programa, veamos paso por paso como utilizarlas
 
