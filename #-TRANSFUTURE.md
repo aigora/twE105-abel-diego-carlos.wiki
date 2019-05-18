@@ -107,6 +107,14 @@ Podremos elegir entre introducir nuevas rutas o cambiar los precios establecidos
 
 Nos solicitara introducir el origen (MADRID) y el destino (ASTURIAS) así como la distancia en kilometros que existen entre origen y destino. 
 Si todo es correcto, pulsando la tecla 'ENTER', dicha ruta se guardará en los ficheros del programa para que esté disponible para los usuarios.
+ - Cambiar precios:
+
+![](
+
+Se nos pedirá introducir las nuevas tasas; teniendo en cuenta que:
+  - Para introducir el nuevo precio del kilometraje, tendremos que introducir el precio en euros que se va a cobrar por kilimetro recorrido.
+
+
 
 
 
