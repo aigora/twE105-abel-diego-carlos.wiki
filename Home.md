@@ -5,7 +5,7 @@
 
 [2. Tutorial](https://github.com/aigora/twE105-abel-diego-carlos/wiki/2.-Tutorial)
 
-[3. Código] 
+[3. Código](https://github.com/aigora/twE105-abel-diego-carlos/wiki/3.C%C3%B3digo)
 
 [4. Logo](https://github.com/aigora/twE105-abel-diego-carlos/wiki/4.-Logo)
 
